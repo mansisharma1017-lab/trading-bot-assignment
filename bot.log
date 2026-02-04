@@ -1,0 +1,4 @@
+2026-02-04 16:27:16,398 INFO REQUEST BTCUSDT BUY MARKET 0.001 None
+2026-02-04 16:30:26,711 INFO REQUEST BTCUSDT BUY MARKET 0.002 None
+2026-02-04 16:30:27,295 INFO RESPONSE {'orderId': 12110722337, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ993f7dd2b2bac5bd76d0ae', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770202831155}
+2026-02-04 16:32:40,969 INFO REQUEST BTCUSDT SELL LIMIT 0.002 30000.0
